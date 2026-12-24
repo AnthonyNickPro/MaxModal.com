@@ -47,9 +47,10 @@ I joined as an **external consultant on the client (owner) side** — not as a s
 ## Links
 
 - Main platform — https://maxmodal.com
-- Silk Road Index (MSRI) — https://index.maxmodal.com/
 - AI voice-quoting demo — https://agi.maxmodal.com/
-
+- Silk Road Index (MSRI) — https://index.maxmodal.com/
+<img width="2104" height="1222" alt="screen" src="https://github.com/user-attachments/assets/a9800dfe-836f-4e3f-9d68-ca6974d96f54" />
+*The MSRI interface I designed — interactive China–Europe multimodal freight index.*
 ---
 
 ## Note on Confidentiality
